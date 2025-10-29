@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Job Application Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h2>Online Job Application</h2>
+    <div id="progress">Step 1 of 3</div>
+
+    <form id="jobForm">
+      <!-- STEP 1 -->
+      <div class="form-step active" id="step1">
+        <h3>Personal Information</h3>
+        <label>Name:</label>
+        <input type="text" id="name" required />
+        <small class="error"></small>
+
+        <label>Email:</label>
+        <input type="email" id="email" required />
+        <small class="error"></small>
+
+        <label>Phone:</label>
+        <input type="text" id="phone" maxlength="10" required />
+        <small class="error"></small>
+
+        <button type="button" id="next1">Next</button>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="form-step" id="step2">
+        <h3>Job Details</h3>
+        <label>Position:</label>
+        <select id="position" required>
+          <option value="">Select</option>
+          <option>Frontend Developer</option>
+          <option>Backend Developer</option>
+          <option>Full Stack Developer</option>
+        </select>
+        <small class="error"></small>
+
+        <label>Expected Salary (in ₹):</label>
+        <input type="number" id="salary" required />
+        <small class="error"></small>
+
+        <label>Upload Resume (PDF only):</label>
+        <input type="file" id="resume" accept=".pdf" required />
+        <small class="error"></small>
+        <p id="filePreview"></p>
+
+        <div class="buttons">
+          <button type="button" id="prev2">Previous</button>
+          <button type="button" id="next2">Next</button>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="form-step" id="step3">
+        <h3>Preferences</h3>
+        <label>Work Mode:</label>
+        <label><input type="radio" name="workMode" value="Remote" required /> Remote</label>
+        <label><input type="radio" name="workMode" value="Office" required /> Office</label>
+        <small class="error"></small>
+
+        <label>
+          <input type="checkbox" id="agree" /> I agree to the Terms & Conditions
+        </label>
+        <small class="error"></small>
+
+        <div class="buttons">
+          <button type="button" id="prev3">Previous</button>
+          <button type="submit" id="submitBtn">Submit</button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
